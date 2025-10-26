@@ -1,0 +1,17 @@
+
+
+#Ignore vscode AI rules
+.github\instructions\codacy.instructions.md
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+build/
+dist/
+*.spec
+*.log
+asistente.log
+.DS_Store
+Thumbs.db
